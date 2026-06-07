@@ -1,0 +1,31 @@
+{
+  "_comment": "Chemins vers vos rapports / présentations (optionnel — pour extraire des images)",
+  "documents": {
+    "saeventes": [
+      "F:\\BUT_SD\\Outils_decisionnels\\Rapport_BI_pdf.pdf",
+      "F:\\BUT_SD\\Outils_decisionnels\\Documentation_technique.pdf",
+      "F:\\BUT_SD\\Outils_decisionnels\\Projet_sid.pbix",
+      "F:\\BUT_SD\\Outils_decisionnels\\Modele_etoile_vente.drawio"
+    ],
+    "datamining": [
+      "F:\\BUT_SD\\SAE_CROISSANCE\\Projet data-mining.pdf",
+      "F:\\BUT_SD\\SAE_CROISSANCE\\Projet-Data-Mining-\\DataMining.Rmd"
+    ],
+    "migration": [
+      "F:\\BUT_SD\\Projet_NoSQL\\Projet_MigrationSql_Nosql.pdf"
+    ],
+    "tetris": [
+      "F:\\BUT_SD\\Programmation_web\\TP3WEB PROGRAMMATION WEB.docx"
+    ]
+  },
+  "avatar": "",
+  "saeventes1": "C:\\Users\\Claudia\\OneDrive\\Bureau\\Portfolio\\images\\saeventes1.png",
+  "saeventes2": "C:\\Users\\Claudia\\OneDrive\\Bureau\\Portfolio\\images\\saeventes2.png",
+  "datamining1": "C:\\Users\\Claudia\\OneDrive\\Bureau\\Portfolio\\images\\datamining1.png",
+  "datamining2": "C:\\Users\\Claudia\\OneDrive\\Bureau\\Portfolio\\images\\datamining2.png",
+  "tetris": "C:\\Users\\Claudia\\OneDrive\\Bureau\\Portfolio\\images\\tetris.png",
+  "migration": "C:\\Users\\Claudia\\OneDrive\\Bureau\\Portfolio\\images\\migration.png",
+  "powerbi": "C:\\Users\\Claudia\\OneDrive\\Bureau\\Portfolio\\images\\powerbi.png",
+  "phr": "C:\\Users\\Claudia\\OneDrive\\Bureau\\Portfolio\\images\\phr.png",
+  "industrie": "C:\\Users\\Claudia\\OneDrive\\Bureau\\Portfolio\\images\\industrie.png"
+}

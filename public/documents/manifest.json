@@ -1,0 +1,106 @@
+{
+  "saeventes": [
+    {
+      "file": "rapport_bi_pdf.pdf",
+      "label": "Rapport BI complet",
+      "type": "pdf"
+    },
+    {
+      "file": "documentation_technique.pdf",
+      "label": "Documentation technique",
+      "type": "pdf"
+    },
+    {
+      "file": "guide_utilisateur.pdf",
+      "label": "Guide utilisateur",
+      "type": "pdf"
+    },
+    {
+      "file": "tp-conception-sid-avec-scripts-sql.pdf",
+      "label": "TP Conception SID",
+      "type": "pdf"
+    },
+    {
+      "file": "projet_sid.pbix",
+      "label": "Dashboard Power BI (.pbix)",
+      "type": "download"
+    },
+    {
+      "file": "modele_etoile_vente.drawio",
+      "label": "Modèle en étoile (.drawio)",
+      "type": "download"
+    }
+  ],
+  "datamining": [
+    {
+      "file": "projet-data-mining.pdf",
+      "label": "Rapport datamining",
+      "type": "pdf"
+    },
+    {
+      "file": "datamining.rmd.rmd",
+      "label": "Notebook R (.Rmd)",
+      "type": "download"
+    }
+  ],
+  "migration": [
+    {
+      "file": "projet_migrationsql_nosql.pdf",
+      "label": "Rapport migration SQL → NoSQL",
+      "type": "pdf"
+    }
+  ],
+  "tetris": [
+    {
+      "file": "tp3web-programmation-web.docx",
+      "label": "Sujet TP Programmation Web",
+      "type": "download"
+    },
+    {
+      "file": "readme.md",
+      "label": "README — API_Team",
+      "type": "download"
+    },
+    {
+      "file": "help.txt",
+      "label": "Ressources & lien GitHub",
+      "type": "download"
+    },
+    {
+      "file": "requirements.txt",
+      "label": "Dépendances (requirements.txt)",
+      "type": "download"
+    },
+    {
+      "file": "tint.log.txt",
+      "label": "Exemple de logs Tetris",
+      "type": "download"
+    },
+    {
+      "file": "api_team_source.zip",
+      "label": "Code source API_Team (.zip)",
+      "type": "download"
+    }
+  ],
+  "powerbi": [
+    {
+      "file": "dashbord_climate.pbix",
+      "label": "Dashboard climat agricole (.pbix)",
+      "type": "download"
+    }
+  ],
+  "phr": [
+    {
+      "file": "phr_virus_informatique_presentation.pdf",
+      "label": "Présentation PHR — virus informatiques",
+      "type": "pdf"
+    }
+  ],
+  "industrie": [
+    {
+      "file": "presentation-industrie-moderne.pdf",
+      "label": "Présentation — Industrie française",
+      "type": "pdf"
+    }
+  ]
+}

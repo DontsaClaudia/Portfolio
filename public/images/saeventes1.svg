@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="SAEVENTES">
+  <rect width="800" height="450" fill="#1a1a2e"/>
+  <rect x="40" y="40" width="720" height="370" rx="12" fill="none" stroke="#4f7cac" stroke-width="2" opacity="0.35"/>
+  <text x="400" y="210" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="42">SAEVENTES</text>
+  <text x="400" y="255" text-anchor="middle" fill="#4f7cac" font-family="Arial, sans-serif" font-size="20">Data Warehouse · Vue 1</text>
+  <text x="400" y="320" text-anchor="middle" fill="#ffffff" opacity="0.55" font-family="Arial, sans-serif" font-size="14">Remplacer par votre capture dans public/images/</text>
+</svg>

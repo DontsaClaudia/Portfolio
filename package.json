@@ -1,0 +1,18 @@
+{
+  "name": "portfolio-claudia",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sync-images": "node scripts/sync-images.mjs",
+    "sync-documents": "node scripts/sync-documents.mjs",
+    "scan-but-sd": "node scripts/scan-but-sd.mjs",
+    "sync-all": "npm run sync-images && npm run sync-documents"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}

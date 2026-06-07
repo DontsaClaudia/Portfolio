@@ -1,0 +1,57 @@
+{
+  "_comment": "Index des ressources BUT_SD (F:\\cours\\BUT_SD) liées au portfolio",
+  "basePath": "F:\\BUT_SD",
+  "projects": {
+    "saeventes": {
+      "folder": "Outils_decisionnels",
+      "portfolioImages": ["saeventes1", "saeventes2"],
+      "sources": [
+        "Rapport_BI_pdf.pdf",
+        "Documentation_technique.pdf",
+        "Guide_utilisateur.pdf",
+        "Projet_sid.pbix",
+        "Modele_etoile_vente.drawio",
+        "TP Conception SID avec scripts SQL.pdf"
+      ],
+      "note": "Ouvrir Projet_sid.pbix pour une capture Power BI, ou Modele_etoile_vente.drawio pour le schéma en étoile"
+    },
+    "datamining": {
+      "folder": "SAE_CROISSANCE",
+      "portfolioImages": ["datamining1", "datamining2"],
+      "sources": [
+        "Projet data-mining.pdf",
+        "Projet-Data-Mining-/DataMining.Rmd",
+        "Projet-Data-Mining-/croissance.csv"
+      ],
+      "note": "Ouvrir DataMining.Rmd dans RStudio, exécuter les chunks graphiques, exporter en PNG"
+    },
+    "migration": {
+      "folder": "Projet_NoSQL",
+      "portfolioImages": ["migration"],
+      "sources": ["Projet_MigrationSql_Nosql.pdf"],
+      "note": "Captures depuis le rapport PDF ou MongoDB Compass"
+    },
+    "tetris": {
+      "folder": "Programmation_web",
+      "portfolioImages": ["tetris"],
+      "sources": ["TP3Web/", "TP3WEB PROGRAMMATION WEB.docx"],
+      "note": "Lancer l'API FastAPI et capturer localhost/docs (Swagger)"
+    },
+    "powerbi": {
+      "folder": "Outils_decisionnels",
+      "portfolioImages": ["powerbi"],
+      "sources": ["Projet_sid.pbix"],
+      "note": "Même fichier PBIX que SAEVENTES si dashboard climat ailleurs"
+    },
+    "big_data": {
+      "folder": "Big_Data",
+      "portfolioImages": [],
+      "sources": [
+        "Tp1_bigdata.ipynb",
+        "tp2_bigdata.ipynb",
+        "Introduction au big data.pdf"
+      ],
+      "note": "Projet optionnel — pas encore dans le portfolio"
+    }
+  }
+}

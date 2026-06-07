@@ -1,0 +1,206 @@
+---
+title: "DataMining"
+output: html_document
+---
+
+```{r}
+#IMPORTATION DES DONNEES
+
+croissance  <- read.csv("croissance.csv", encoding = "UTF-8")
+croissance
+```
+
+```{r}
+
+
+# Chargement des librairies de base
+install.packages("tidyverse") 
+install.packages("dplyr") 
+install.packages("tidyr") 
+install.packages("splines")
+install.packages("skimr")
+install.packages("GGally")
+install.packages("scales")
+install.packages("janitor")
+install.packages("zoo")
+install.packages("ggplot2")
+```
+
+```{r}
+#Chargement des parckages
+library(tidyverse)
+library(dplyr)
+library(tidyr)
+library(splines)
+library(skimr)
+library(GGally)
+library(scales)
+library(janitor)
+library(zoo)
+library(ggplot2)
+```
+
+```{r}
+#vue globale des données
+glimpse(croissance)
+summary(croissance)
+```
+
+```{r}
+###################### PRETRAITEMENT DES DONNEES #####################################
+
+# CONVERSION DE SEXE EN FACTEUR
+croissance$sexe <- as.factor(croissance$sexe)
+
+summary(croissance)
+
+# Denommination du nombre total d'indidividus
+library(dplyr)
+unique(croissance$ind)
+
+# IDENTIFAICATION  ET TRAITEMENT DES VALEURS MANQUANTES
+
+#### IDENTIFICATION
+
+colSums(is.na(croissance))
+
+# SI il existe des lignes avec aucune information
+croissance %>% 
+  filter(is.na(taille) & is.na(poids) & is.na(sexe))
+
+# SI il existe des individdus ayant au moins une valeur valeur manquante
+croissance %>% 
+  filter(is.na(taille) | is.na(poids) | is.na(sexe))
+
+#Somme des individus ayant au moins une valeur manquante
+croissance %>% 
+  filter(is.na(taille) | is.na(poids) | is.na(sexe)) %>% 
+  summarise(nb_valeurs_manquantes = n())
+croissance$sexe
+
+#### TRAITEMENTS
+
+#Traitement du sexe 
+
+croissance_net <- croissance %>%
+  group_by(ind) %>%
+  mutate(sexe = coalesce(sexe, first(na.omit(sexe)))) %>%
+  ungroup()
+
+# Vérification : encore des NA ?
+sum(is.na(croissance_net$sexe))
+croissance_net$sexe
+
+
+# Traitement de la taille (interpolation linéaire) et du poids (interpollation cubique)
+
+# Interpolation linéaire + extrapolation pour la colonne taille
+croissance_net <- croissance_net %>%
+  group_by(ind) %>%
+  arrange(age) %>%
+  mutate(
+    taille = ifelse(
+      is.na(taille),
+      approx(
+        x = age[!is.na(taille)],
+        y = taille[!is.na(taille)],
+        xout = age,
+        rule = 2  # Autorise l’extrapolation aux extrémités
+      )$y,
+      taille
+    )
+  ) %>%
+  ungroup()
+
+# Vérification du nombre de valeurs manquantes après traitement
+sum(is.na(croissance_net$taille))
+
+
+#  Interpolation cubique pour le poids
+
+croissance_net <- croissance_net %>%
+  group_by(ind) %>%
+  arrange(age) %>%
+   mutate(
+    poids = ifelse(
+      is.na(poids),
+      approx(
+        x = age[!is.na(poids)],
+        y = poids[!is.na(poids)],
+        xout = age,
+        rule = 2  # Autorise l’extrapolation aux extrémités
+      )$y,
+      poids
+    )
+  ) %>%
+  ungroup()
+
+
+# Vérification du nombre de valeurs manquantes après traitement
+sum(is.na(croissance_net$poids))
+
+
+colSums(is.na(croissance_net))
+
+#croissance_net <- croissance_net %>%
+#  arrange(age) 
+
+
+nrow(croissance_net)
+
+
+#write.csv(croissance_net, file = "croissance_net.csv", col.names = TRUE, row.names = FALSE)
+which(croissance_net$ind=="ind_2")
+
+```
+```{r}
+# Graphique avant/après interpolation
+
+#  Visualisation pour tous les individus
+ggplot(croissance_net, aes(x = age, group = ind)) +
+  # Courbe de taille interpolée
+  geom_line(aes(y = taille_interpol, color = factor(ind)), size = 1) +
+  labs(title = "Évolution de la taille (interpolation linéaire)",
+       x = "Âge",
+       y = "Taille",
+       color = "Individu") +
+  theme_minimal() +
+  theme(legend.position = "none")  # retire la légende si tu as beaucoup d’individus
+
+#  Même chose pour le poids
+ggplot(croissance_net, aes(x = age, group = ind)) +
+  geom_line(aes(y = poids_interpol, color = factor(ind)), size = 1) +
+  labs(title = "Évolution du poids (interpolation cubique)",
+       x = "Âge",
+       y = "Poids",
+       color = "Individu") +
+  theme_minimal() +
+  theme(legend.position = "none")
+```
+
+```{r}
+########################## ANALYSE DESCRIPTIVE ##############
+
+croissance2 <- croissance_net
+
+
+summary(croissance2)
+
+###### DONNEES PAR SEXE ###################
+
+
+########### DONNEES DES FEMMES ##########
+
+
+```
+
+```{r}
+################
+```
+
+
+ 
+ 
+
+
+

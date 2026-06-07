@@ -1,0 +1,34 @@
+{
+  "_comment": "Sources des documents — chemins absolus. Relancez npm run sync-documents après modification.",
+  "saeventes": [
+    { "src": "F:\\BUT_SD\\Outils_decisionnels\\Rapport_BI_pdf.pdf", "label": "Rapport BI complet" },
+    { "src": "F:\\BUT_SD\\Outils_decisionnels\\Documentation_technique.pdf", "label": "Documentation technique" },
+    { "src": "F:\\BUT_SD\\Outils_decisionnels\\Guide_utilisateur.pdf", "label": "Guide utilisateur" },
+    { "src": "F:\\BUT_SD\\Outils_decisionnels\\TP Conception SID avec scripts SQL.pdf", "label": "TP Conception SID" },
+    { "src": "F:\\BUT_SD\\Outils_decisionnels\\Projet_sid.pbix", "label": "Dashboard Power BI (.pbix)" },
+    { "src": "F:\\BUT_SD\\Outils_decisionnels\\Modele_etoile_vente.drawio", "label": "Modèle en étoile (.drawio)" }
+  ],
+  "datamining": [
+    { "src": "F:\\BUT_SD\\SAE_CROISSANCE\\Projet data-mining.pdf", "label": "Rapport datamining" },
+    { "src": "F:\\BUT_SD\\SAE_CROISSANCE\\Projet-Data-Mining-\\DataMining.Rmd", "label": "Notebook R (.Rmd)" }
+  ],
+  "migration": [
+    { "src": "F:\\BUT_SD\\Projet_NoSQL\\Projet_MigrationSql_Nosql.pdf", "label": "Rapport migration SQL → NoSQL" }
+  ],
+  "tetris": [
+    { "src": "F:\\BUT_SD\\Programmation_web\\TP3WEB PROGRAMMATION WEB.docx", "label": "Sujet TP Programmation Web" },
+    { "src": "C:\\Users\\Claudia\\Downloads\\projet_intensif\\projet_intensif\\API_Team\\README.md", "label": "README — API_Team" },
+    { "src": "C:\\Users\\Claudia\\Downloads\\projet_intensif\\projet_intensif\\API_Team\\help.txt", "label": "Ressources & lien GitHub" },
+    { "src": "C:\\Users\\Claudia\\Downloads\\projet_intensif\\projet_intensif\\API_Team\\requirements.txt", "label": "Dépendances (requirements.txt)" },
+    { "src": "C:\\Users\\Claudia\\Downloads\\projet_intensif\\projet_intensif\\API_Team\\docs\\tint.log.txt", "label": "Exemple de logs Tetris" }
+  ],
+  "powerbi": [
+    { "src": "F:\\MS2D2\\Tableau de bord\\dashbord_climate.pbix", "label": "Dashboard climat agricole (.pbix)" }
+  ],
+  "phr": [
+    { "src": "C:\\Users\\Claudia\\Downloads\\PHR_virus_informatique_presentation.pdf", "label": "Présentation PHR — virus informatiques" }
+  ],
+  "industrie": [
+    { "src": "C:\\Users\\Claudia\\Downloads\\Présentation industrie moderne.pdf", "label": "Présentation — Industrie française" }
+  ]
+}

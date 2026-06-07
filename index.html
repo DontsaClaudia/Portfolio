@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claudia Babette DONTSA WEMBE - Portfolio Data</title>
+  <meta name="description" content="Portfolio de Claudia Babette DONTSA WEMBE, BUT3 Science des données VCOD, à la recherche d'une alternance à partir de septembre 2026.">
+  <meta name="author" content="Claudia Babette DONTSA WEMBE">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://dontsaclaudia.github.io/Portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Claudia Babette DONTSA WEMBE - Portfolio Data">
+  <meta property="og:description" content="Étudiante en Science des données - Visualisation - Outils décisionnels - Recherche d'alternance septembre 2026">
+  <meta property="og:image" content="/images/avatar.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-pill">
+      <a href="#about" class="logo" data-i18n="nav.logo">Mon Portfolio</a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" data-i18n-aria="nav.menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about" data-i18n="nav.about">Profil</a>
+        <a href="#skills" data-i18n="nav.skills">Compétences</a>
+        <a href="#projects" data-i18n="nav.projects">Projets</a>
+        <a href="#exp" data-i18n="nav.exp">Expériences</a>
+        <a href="#formations" data-i18n="nav.education">Formation</a>
+      </div>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="nav-cta" id="btn-contact-nav" data-i18n="nav.contact">Me contacter</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="about">
+      <div class="hero-content">
+        <div class="hero-label"><span class="hero-label-line"></span><span data-i18n="hero.label">Portfolio</span></div>
+        <h1>Claudia Babette<br><em>DONTSA WEMBE</em></h1>
+        <p class="hero-tagline" data-i18n-html="hero.tagline">Analyser. Visualiser. <em>Décider.</em></p>
+        <p class="hero-sub" data-content="hero.sub">Étudiante spécialisée en visualisation et conception d'outils décisionnels. Je transforme des données complexes en insights clairs, actionnables et visuellement percutants.</p>
+        <div class="hero-role" data-content="hero.role">Étudiante - Science des données - VCOD</div>
+        <div class="hero-dispo" data-content="hero.availability">Recherche d'une alternance - Septembre 2026</div>
+        <div class="hero-btns">
+          <button type="button" class="btn-main" id="btn-projects" data-i18n="hero.btnProjects">Voir mes projets</button>
+          <a class="btn-cv" id="btn-cv" href="/Cv_alternance_2026_babette.pdf" download data-i18n="hero.btnCv">Télécharger mon CV</a>
+        </div>
+      </div>
+      <div class="avatar-wrap">
+        <div class="avatar-ring">
+          <img class="avatar-photo" src="/images/avatar.jpg" alt="Photo de Claudia Babette DONTSA WEMBE" width="320" height="400" data-i18n-aria="hero.avatarAlt">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="sec-label" data-i18n="sections.skillsLabel">Ce que je maîtrise</div>
+      <h2 class="sec-title" data-i18n="sections.skillsTitle">Compétences</h2>
+      <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="sec-label" data-i18n="sections.projectsLabel">Mes réalisations</div>
+      <h2 class="sec-title"><span data-i18n="sections.projectsTitle">Projets</span> <span class="sec-hint" data-i18n="sections.projectsHint">- cliquer pour en savoir plus</span></h2>
+      <div class="pg" id="pg"></div>
+    </section>
+
+    <section class="section" id="exp">
+      <div class="sec-label" data-i18n="sections.expLabel">Parcours professionnel</div>
+      <h2 class="sec-title" data-i18n="sections.expTitle">Expériences</h2>
+      <div class="list" id="experience-list"></div>
+    </section>
+
+    <section class="section" id="formations">
+      <div class="sec-label" data-i18n="sections.educationLabel">Parcours académique</div>
+      <h2 class="sec-title" data-i18n="sections.educationTitle">Formation</h2>
+      <div class="list" id="education-list"></div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="sec-label" data-i18n="sections.contactLabel">Alternance</div>
+      <h2 class="sec-title" data-i18n="sections.contactTitle">Recherche d'alternance</h2>
+      <div class="cg">
+        <div class="cg-left">
+          <p class="ci" data-content="contact.intro">À la recherche d'une alternance à partir de septembre 2026, en analyse de données, visualisation ou conception d'outils décisionnels.</p>
+          <div class="cl cl-primary" id="contact-links-primary"></div>
+        </div>
+        <div class="cl cl-secondary" id="contact-links-secondary"></div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Claudia Babette DONTSA WEMBE</p>
+      <p data-i18n="footer.degree">BUT3 Science des données - VCOD</p>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button type="button" class="lightbox-close" aria-label="Fermer" data-i18n-aria="lightbox.close">×</button>
+    <img id="lightbox-img" src="" alt="">
+    <div class="lightbox-hint" data-i18n="lightbox.hint">Clic ou Échap pour fermer</div>
+  </div>
+
+  <div class="modal" id="modal">
+    <div class="modal-inner">
+      <div class="modal-nav">
+        <button type="button" class="back-btn" id="back-btn" data-i18n="modal.back">← Retour aux projets</button>
+        <div class="proj-arrows">
+          <button type="button" class="arr-btn" id="prevBtn" data-i18n="modal.prev">← Précédent</button>
+          <button type="button" class="arr-btn" id="nextBtn" data-i18n="modal.next">Suivant →</button>
+        </div>
+      </div>
+      <div id="mc"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
